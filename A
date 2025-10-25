@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solusi Tugasmu - Jasa Pendidikan Terpercaya</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .hero {
+            background-color: #e9ecef;
+            padding: 50px;
+            text-align: center;
+        }
+        .services {
+            padding: 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .service {
+            background-color: white;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .contact {
+            padding: 50px;
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+        }
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        input, textarea, button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #28a745;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Solusi Tugasmu</h1>
+        <p>Jasa Pendidikan Terpercaya untuk Semua Kebutuhan Akademik Anda</p>
+        <nav>
+            <a href="#services">Layanan</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Selamat Datang di Solusi Tugasmu</h2>
+        <p>Kami menyediakan berbagai layanan jasa pendidikan untuk membantu Anda menyelesaikan tugas, skripsi, dan proyek akademik dengan mudah dan berkualitas tinggi.</p>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Layanan Kami</h2>
+        <div class="service">
+            <h3>Cek Plagiasi</h3>
+            <p>Kami menggunakan alat canggih untuk memeriksa tingkat plagiarisme dalam dokumen Anda. Pastikan karya Anda asli dan bebas dari plagiarisme.</p>
+        </div>
+        <div class="service">
+            <h3>Penurunan Plagiasi</h3>
+            <p>Bantuan untuk menurunkan tingkat plagiarisme melalui penulisan ulang dan editing yang profesional, tanpa mengubah makna utama.</p>
+        </div>
+        <div class="service">
+            <h3>Tata Layout Dokumen</h3>
+            <p>Perbaikan tata letak, format, dan desain dokumen agar terlihat rapi, profesional, dan sesuai standar akademik.</p>
+        </div>
+        <div class="service">
+            <h3>Konsultasi</h3>
+            <p>Konsultasi langsung dengan ahli pendidikan untuk bimbingan tugas, penelitian, atau masalah akademik lainnya.</p>
+        </div>
+        <div class="service">
+            <h3>Layanan Lainnya</h3>
+            <p>Termasuk proofreading, editing bahasa, pembuatan presentasi, dan bantuan tugas harian. Hubungi kami untuk detail lebih lanjut.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Pesan Layanan Sekarang</h2>
+        <p>Isi formulir di bawah untuk pemesanan atau konsultasi gratis.</p>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Nama Anda" required>
+            <input type="email" id="email" placeholder="Email Anda" required>
+            <input type="text" id="service" placeholder="Layanan yang Dibutuhkan (contoh: Cek Plagiasi)" required>
+            <textarea id="message" placeholder="Pesan atau Detail Tambahan" rows="5" required></textarea>
+            <button type="submit">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Solusi Tugasmu. Semua Hak Dilindungi.</p>
+        <p>Kontak: info@solusitugasmu.com | Telepon: +62 123 456 789</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            alert('Terima kasih! Pesan Anda telah dikirim. Kami akan menghubungi Anda segera.');
+            // Di sini Anda bisa tambahkan kode untuk mengirim data ke server (misalnya, menggunakan AJAX atau backend).
+        });
+    </script>
+</body>
+</html>
